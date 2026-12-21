@@ -1,5 +1,7 @@
 # Quiz Generator from Course Notes
 
+**Live app:** https://quiz-generator-dfx5ft4dnqyubvprc4pkey.streamlit.app/
+
 Upload course notes (PDF, DOCX, or TXT) and get a quiz with an answer key. The app makes
 MCQ, True/False, and fill-in-the-blank questions with rule-based templates. It works offline.
 Quizzes export as CSV, Excel, or PDF, and you can take the quiz in the app with scoring.
